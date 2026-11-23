@@ -3793,18 +3793,6 @@ APP.views.overview = function () {
         '<div class="stage-strip">' + stageCards + '</div>' +
       '</div>' +
       '<div class="card card-pad">' +
-        '<div class="section-title" style="font-size:16px"><span class="num">Ⅱ</span>本次提交信息</div>' +
-        '<dl class="info-list" style="margin-top:12px">' +
-          '<dt>课程</dt><dd>' + esc(META.course) + '</dd>' +
-          '<dt>项目</dt><dd>' + esc(META.program) + '</dd>' +
-          '<dt>模块</dt><dd>' + esc(META.module) + '（模块三 · 本次提交）</dd>' +
-          '<dt>作业</dt><dd>' + esc(META.assignment) + '</dd>' +
-          '<dt>版本</dt><dd>' + esc(META.version) + '（' + esc(META.date) + '）</dd>' +
-          '<dt>提交网址</dt><dd><a href="' + esc(META.links.self) + '">' + esc(META.links.self) + '</a></dd>' +
-          '<dt>提交形式</dt><dd>本页网址链接 ＋ 简要说明（AI 工具、设计思路、使用说明、特点/优点）</dd>' +
-          '<dt>署名</dt><dd class="muted" style="font-weight:400">（按评分要求不在页面展示个人信息；提交时可在作业板块填写）</dd>' +
-        '</dl>' +
-        '<div class="hr"></div>' +
         '<div class="panel-title"><span class="dot"></span>模块与后续更新</div>' +
         '<div class="module-cards">' +
           '<div class="module-card current"><div class="mc-tag">本次提交 · ' + esc(META.version) + '</div><h4>肾小球肾炎的发病机制与常见类型</h4><p>知识图谱 + 问题图谱 + 7 病例 + 学习工具，覆盖病生 / 病理 / 药理三个专业教学活动。</p></div>' +
